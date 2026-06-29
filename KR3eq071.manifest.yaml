@@ -1,0 +1,636 @@
+canonical_identifier: bkk:krp/KR3eq071/v1
+canonical_location: https://kanripo.org/bkk/KR3eq071/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 素軒醫語
+  identifiers:
+    krp: KR3eq071
+  tags:
+    kr-categories: KR3eq
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq071.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eq071_000.yaml, hash: 'sha256:1d6cf040260cad28902e348f4f4dcf944e6bb48be9a9afed80c96c9b85bb824f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eq071_000.markers.yaml, hash: 'sha256:2e92c983cc0747d0819c2780594906906fa48e563bbf8bd7d0d65a49673f33df'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 415
+  label: 徐序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d3.h1s1
+    span:
+    - front
+    - 415
+    - 780
+  label: 秦序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d4.h1s1
+    span:
+    - front
+    - 780
+    - 1093
+  label: 華序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d5.h1s1
+    span:
+    - front
+    - 1093
+    - 1193
+  label: 李序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6.h1s1
+    span:
+    - body
+    - 0
+    - 20819
+  label: 素軒醫語
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d4
+    span:
+    - body
+    - 68
+    - 458
+  label: 一大青龍證確是溫病
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d5
+    span:
+    - body
+    - 458
+    - 850
+  label: 二桂枝證仍在者可與桂枝湯更汗
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d6
+    span:
+    - body
+    - 850
+    - 1181
+  label: 三傷寒中鳳根源在時令
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d7
+    span:
+    - body
+    - 1181
+    - 1416
+  label: 四陽明病用桂枝湯之疑義
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d8
+    span:
+    - body
+    - 1416
+    - 1587
+  label: 五陽明篇開端之疑義
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d9
+    span:
+    - body
+    - 1587
+    - 1793
+  label: 六桂枝證之脈
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d10
+    span:
+    - body
+    - 1793
+    - 2103
+  label: 七酒客病不可服桂枝湯之推論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d11
+    span:
+    - body
+    - 2103
+    - 2484
+  label: 八太陽溫病解
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d12
+    span:
+    - body
+    - 2484
+    - 3027
+  label: 九太陽非太陽之辨
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d13
+    span:
+    - body
+    - 3027
+    - 3367
+  label: 十由張仲景大青龍湯到張壽甫清解涼解諸方
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d14
+    span:
+    - body
+    - 3367
+    - 3779
+  label: 十一視其後者而鞭之
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d15
+    span:
+    - body
+    - 3779
+    - 4139
+  label: 十二風溫發汗辨
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d16
+    span:
+    - body
+    - 4139
+    - 4527
+  label: 十三傷寒溫病辨異
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d17
+    span:
+    - body
+    - 4527
+    - 5041
+  label: 十四陰陽升降
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d18
+    span:
+    - body
+    - 5041
+    - 5313
+  label: 十五陰陽表裡寒熱
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d19
+    span:
+    - body
+    - 5313
+    - 5551
+  label: 十六贊鹽山張錫純
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d20
+    span:
+    - body
+    - 5551
+    - 5896
+  label: 十七風溫汗解辨
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d21
+    span:
+    - body
+    - 5896
+    - 6226
+  label: 十八發汗與解肌不同
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d22
+    span:
+    - body
+    - 6226
+    - 6635
+  label: 十九榮衛是體氣是用
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d23
+    span:
+    - body
+    - 6635
+    - 6973
+  label: 二十衛病而榮不病是神經病
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d24
+    span:
+    - body
+    - 6973
+    - 7429
+  label: 二十一古中醫學多從力字上用功夫
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d25
+    span:
+    - body
+    - 7429
+    - 7806
+  label: 二十二氣化者即佛家言用科學家言力也
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d26
+    span:
+    - body
+    - 7806
+    - 8224
+  label: 二十三由潛力之理悟得同氣相求之理
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d27
+    span:
+    - body
+    - 8224
+    - 8762
+  label: 二十四器官療法答客難
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d28
+    span:
+    - body
+    - 8762
+    - 9095
+  label: 二十五潛力之義與東方文化
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d29
+    span:
+    - body
+    - 9095
+    - 9591
+  label: 二十六能實創化之說與氣化之義
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d30
+    span:
+    - body
+    - 9591
+    - 10055
+  label: 二十七東洞氏與仲景學
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d31
+    span:
+    - body
+    - 10055
+    - 10454
+  label: 二十八色非虛設形不徒然
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d32
+    span:
+    - body
+    - 10454
+    - 10940
+  label: 二十九成分與成分相反相成之力與利用
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d33
+    span:
+    - body
+    - 10940
+    - 11314
+  label: 三十無所非能無能非所
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d34
+    span:
+    - body
+    - 11314
+    - 11529
+  label: 三十一陰中有陽陽中有陰
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d35
+    span:
+    - body
+    - 11529
+    - 11832
+  label: 三十二以委曲積漸之哲理解病理
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d36
+    span:
+    - body
+    - 11832
+    - 12250
+  label: 三十三太陽少陰表裡之關係
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d37
+    span:
+    - body
+    - 12250
+    - 12689
+  label: 三十四續申前義
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d38
+    span:
+    - body
+    - 12689
+    - 12996
+  label: 三十五陽明胃家實與太陰胃氣弱
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d39
+    span:
+    - body
+    - 12996
+    - 13385
+  label: 三十六陽明裡氣虛即有轉太陰之傾向
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d40
+    span:
+    - body
+    - 13385
+    - 13794
+  label: 三十七臚觀太陰諸病
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d41
+    span:
+    - body
+    - 13794
+    - 14105
+  label: 三十八傷寒論有雜病法與賤丈夫之作俑無後
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d42
+    span:
+    - body
+    - 14105
+    - 14376
+  label: 三十九少陽為樞說
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d43
+    span:
+    - body
+    - 14376
+    - 14758
+  label: 四十續論少陽為樞
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d44
+    span:
+    - body
+    - 14758
+    - 15274
+  label: 四十一從少陽病講到物競天擇
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d45
+    span:
+    - body
+    - 15274
+    - 15770
+  label: 四十二少陽厥陰表裡之關係
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d46
+    span:
+    - body
+    - 15770
+    - 16013
+  label: 四十三太陽為天無所不冒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d47
+    span:
+    - body
+    - 16013
+    - 16253
+  label: 四十四陽明為地無所不歸
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d48
+    span:
+    - body
+    - 16253
+    - 16835
+  label: 四十五覆按太陽陽明者脾約是也九字為指溫病而吉並申斥倡跳出傷寒圈子說者之謬
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d49
+    span:
+    - body
+    - 16835
+    - 17252
+  label: 四十六腸窒扶斯與仲景所謂傷寒
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d50
+    span:
+    - body
+    - 17252
+    - 17664
+  label: 四十七仲景六經之功用
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d51
+    span:
+    - body
+    - 17664
+    - 18139
+  label: 四十八從砭針等事推測古人病菌原蟲之意識
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d52
+    span:
+    - body
+    - 18139
+    - 18443
+  label: 四十九傷寒補天石之功過
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d53
+    span:
+    - body
+    - 18443
+    - 18848
+  label: 五十此土陰陽六經與黑智兒辯證法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d54
+    span:
+    - body
+    - 18848
+    - 19143
+  label: 五十一風字有岐義
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d55
+    span:
+    - body
+    - 19143
+    - 19455
+  label: 五十二春東本甲乙
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d56
+    span:
+    - body
+    - 19455
+    - 19675
+  label: 五十三風為陽邪之我見
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d57
+    span:
+    - body
+    - 19675
+    - 19981
+  label: 五十四大青龍二證傷寒脈緩中鳳脈緊解惑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d58
+    span:
+    - body
+    - 19981
+    - 20359
+  label: 五十五難經傷寒有五說與內經傷寒論相合
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3eq071_jc_000-d6d59
+    span:
+    - body
+    - 20359
+    - 20819
+  label: 五十六假定人體有抗溫抗涼抗寒抗熱四種素力
+  type: section
+  level: 2
+hash: sha256:259fe9fb6abeb20f7a2b7df66a62fc4b6b5af9773c445658a8186e81f2533f73
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
