@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq071_000.yaml, hash: 'sha256:1d6cf040260cad28902e348f4f4dcf944e6bb48be9a9afed80c96c9b85bb824f'}
+  - {seq: 0, filename: KR3eq071_000.yaml, hash: 'sha256:7e131b81298da5690664c34b5b16510dbe9714f1b9425ffbab73f20a5e93dec6'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq071_000.markers.yaml, hash: 'sha256:2e92c983cc0747d0819c2780594906906fa48e563bbf8bd7d0d65a49673f33df'}
+  - {seq: 0, role: markers, filename: assets/KR3eq071_000.markers.yaml, hash: 'sha256:099cd7d5bcbbb7f9ac4056d93492ceb97b0a10bf23856306ed44ce11bd272961'}
 table_of_contents:
 - ref:
     seq: 0
@@ -630,7 +630,4 @@ table_of_contents:
   label: 五十六假定人體有抗溫抗涼抗寒抗熱四種素力
   type: section
   level: 2
-hash: sha256:259fe9fb6abeb20f7a2b7df66a62fc4b6b5af9773c445658a8186e81f2533f73
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:08f38f9e932aa206bbd0c8d0fbc241624468c598588ae04593a605037c7489dc
