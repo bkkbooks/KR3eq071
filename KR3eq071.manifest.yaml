@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eq071/v1
 canonical_location: https://kanripo.org/bkk/KR3eq071/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 素軒醫語
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq071_000.yaml, hash: 'sha256:7e131b81298da5690664c34b5b16510dbe9714f1b9425ffbab73f20a5e93dec6'}
+  - {seq: 0, filename: KR3eq071_000.yaml, hash: 'sha256:ec747e1af69757c8894ff64e248a54f7fcd3775f48753a7e2e9eda062517a353'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq071_000.markers.yaml, hash: 'sha256:099cd7d5bcbbb7f9ac4056d93492ceb97b0a10bf23856306ed44ce11bd272961'}
+  - {seq: 0, role: markers, filename: assets/KR3eq071_000.markers.yaml, hash: 'sha256:122637979343c69c3ae88d5d6efeda941dd35a813d3de51431f6f97dc8240e61'}
 table_of_contents:
 - ref:
     seq: 0
@@ -630,4 +630,7 @@ table_of_contents:
   label: 五十六假定人體有抗溫抗涼抗寒抗熱四種素力
   type: section
   level: 2
-hash: sha256:08f38f9e932aa206bbd0c8d0fbc241624468c598588ae04593a605037c7489dc
+hash: sha256:075d0b0ebc0db7ecd8c0f83e919d602d7c9b13aa328c3f58e4018a582a985687
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
